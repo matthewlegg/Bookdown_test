@@ -130,3 +130,22 @@ You are able to create a network of sanctuaries and safe havens blessed by your 
 You can spend 1 week and 500gp to create a permanent shrine to your deity at a location which is friendly to you, such as an allied stronghold, a friendly temple, or a party member's ship. The owner of the location or vessel must be aware of and give permission for the creation of this shrine. These wayshrines can be anywhere in the campaign world including other planes as long as these conditions are met. As long as the shrine remains intact, the shrine can be used as the destination of your Word of Recall or Teleportation Circle spells (bypassing the need for a permanent teleportation circle at the destination). 
 
 You can have a number of wayshrines active at any given time equal to your Wisdom modifier (minimum 1). If you add an additional wayshrine to the network beyond this number, you may choose which existing wayshrine is removed. Permanent temples to your deity you have visited since acquiring this feature, and the Sanctum bastion special facility, also count as wayshrines for the purpose of this feature but do not count against the limit of active wayshrines you can have at any given time.
+
+
+## Rogue: Gunslinger
+
+::: center-img
+![One shot is all it takes](_images/gunslinger.jpg){width="70%"}
+:::
+
+[WIP]
+
+::: sub-heading
+Level 3: Firearm Experience
+:::
+
+***Proficiency.*** You gain proficiency in the use of Firearms, allowing you to reload one firearm with the use of the Utilize action, and allowing you to repair damaged firearms you recover over the course of a short rest.
+
+***Combat reload.*** In addition to the action types granted by cunning action, you can also use the Utilize action as a Bonus Action during your turn, including to reload a firearm.
+
+***Close quarters fighting.*** While using a one-handed firearm, targets in 5ft do not gain advantage on saving throws to evade your shots.

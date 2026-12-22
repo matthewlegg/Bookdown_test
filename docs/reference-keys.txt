@@ -97,6 +97,7 @@ subclasses
 cleric-diabolic-domain
 cleric-dream-domain
 cleric-travel-domain
+rogue-gunslinger
 feats-character-options
 revised-ranger
 becoming-a-ranger

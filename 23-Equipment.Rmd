@@ -31,7 +31,7 @@ Even early firearms launched projectiles 5 to 8 times the velocity of a medieval
 
 To reflect this, Firearms from this supplement do not use regular to-hit rules as regular weapons do in D&D 5e. Instead, making an attack with a Firearm requires the target to make a **Dexterity saving throw**, with the DC being equal to 8 + the wielder's proficiency bonus + the wielder's Dexterity score (and any magical bonuses), similar to a spell like [Catapult](https://www.dndbeyond.com/spells/2372-catapult). On a success, the shot is evaded. On a fail, the target receives the full damage of the attack. As with most Dexterity saving throws, the save DC is additionally modified by any cover the target benefits from.
 
-Other damage and to-hit bonuses which apply to weapons, such as the Ranger's Hunter's Mark or +1 Artificer infusions still apply. If the wielder would have advantage on their attack, this instead poses disadvanage on the target's Dexterity save, and vice-versa for disadvantage.
+Other damage and to-hit bonuses which apply to weapons, such as the Ranger's Hunter's Mark or +1 Artificer infusions still apply. If a feature would modify the ability modifier the weapon uses (such as True Strike), it instead modifies the ability used to calculate the saving throw DC. If the wielder would have advantage on their attack, this instead poses disadvanage on the target's Dexterity save, and vice-versa for disadvantage.
 
 ::: sub-heading2
 Reloading is slow and complex
@@ -50,6 +50,10 @@ Always have a Plan B
 Due to their slow reload, it was not uncommon for ranged encounters to quickly devolve into close range brawls. To combat this, bulky firearms often doubled up as improvised melee weapons in a pinch. A one handed firearm can function as an improvised club, and a two handed firearm can serve as an improvised greatclub. For the cost of a dagger (2gp), a knife can be affixed to the firearm, allowing it to function as an improvised dagger (one handed firearms) or spear (two handed firearms). The affixed blade counts as a separate weapon to the Firearm when considering weapon enchantments, infusions and other modifiers.
 
 ## Firearm Tables{.panelset}
+
+::: center-img
+![Pick your boomstick](_images/Firearms.jpg){width="70%"}
+:::
 
 ### Small / Medium creatures 
 
@@ -75,7 +79,7 @@ datatable(
 )
 ```
 
-* Hand Cannons stats, including damage type and weapon mastery property, depend on the type of ammunition being used.
+* Hand Cannons stats, including range, damage type and weapon mastery property, depend on the type of ammunition being used.
 
 ### Large creatures 
 
@@ -101,7 +105,7 @@ datatable(
 )
 ```
 
-* Hand Cannons stats, including damage type and weapon mastery property, depend on the type of ammunition being used.
+* Hand Cannons stats, including range, damage type and weapon mastery property, depend on the type of ammunition being used.
 
 ## Firearm Weapon Properties & Mastery Properties
 
