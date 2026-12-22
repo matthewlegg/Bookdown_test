@@ -1,11 +1,11 @@
 Name,Damage,Properties1,Properties2,Mastery,Weight,Cost
-Pistol,2d6 Piercing,"Firearm, Ammunition (60/240, Shot 5sp), Light","Firearm, Ammunition (60/240, Shot 5sp), Light",Vex,3lb.,150gp
-Duelling Pistol,2d10 Piercing,"Firearm, Ammunition (80/320, Shot 5sp)","Firearm, Ammunition (80/320, Shot 5sp), Light",Sap,5lb.,250gp.
-Blunderbuss,2d8 Piercing,"Firearm, Ammunition (30/120, Shot 1gp), Two Handed","Firearm, Ammunition (30/120, Shot 1gp)",Spread,12lb.,400gp
-Musket,3d8 Piercing,"Firearm, Ammunition (100/400, Shot 1gp), Two Handed, Heavy","Firearm, Ammunition (100/400, Shot 1gp)",Pierce,16lb.,500gp
-Hand Cannon (Ball),3d12 Bludgeoning,"Firearm, Ammunition (80/320, Ball 10gp), Two Handed, Very Heavy, Siege","Firearm, Ammunition (80/320, Ball 10gp), Two Handed, Heavy, Siege",Pierce,40lb.,1000gp
-Hand Cannon (Incendiary),3d8 Fire,"Firearm, Ammunition (80/320, Bomb 25gp), Two Handed, Very Heavy","Firearm, Ammunition (80/320, Bomb 25gp), Two Handed, Heavy",Push,-,-
-Hand Cannon (Shrapnel),3d8 Piercing,"Firearm, Ammunition (80/320, Shrapnel 20gp), Two Handed, Very Heavy","Firearm, Ammunition (80/320, Shrapnel 20gp), Two Handed, Heavy",Spread,-,-
+Pistol,2d6 Piercing,"Firearm, Ammunition (Range 60/240, Shot 5sp), Light","Firearm, Ammunition (60/240, Bullet 5sp), Light",Vex,3lb.,150gp
+Duelling Pistol,2d10 Piercing,"Firearm, Ammunition (Range 80/320, Shot 5sp)","Firearm, Ammunition (80/320, Bullet 5sp), Light",Sap,5lb.,250gp
+Blunderbuss,2d8 Piercing,"Firearm, Ammunition (Range 30/120, Shot 1gp), Two Handed","Firearm, Ammunition (30/120, Shot 1gp)",Spread,12lb.,400gp
+Musket,3d8 Piercing,"Firearm, Ammunition (Range 100/400, Shot 1gp), Two Handed, Heavy","Firearm, Ammunition (100/400, Bullet 1gp)",Pierce,16lb.,500gp
+Hand Cannon (Shrapnel),3d8 Piercing,"Firearm, Ammunition (Range 80/320, Shrapnel 5gp), Two Handed, Very Heavy","Firearm, Ammunition (80/320, Shot 5gp), Two Handed, Heavy",Spread,40lb.,1000gp
+Hand Cannon (Ball),3d12 Bludgeoning,"Firearm, Ammunition (Range 80/320, Ball 10gp), Two Handed, Very Heavy, Siege","Firearm, Ammunition (80/320, Ball 10gp), Two Handed, Heavy, Siege",Pierce,-,-
+Hand Cannon (Incendiary),3d10 Fire,"Firearm, Ammunition (Range 80/320, Bomb 20gp), Two Handed, Very Heavy, Siege","Firearm, Ammunition (80/320, Bomb 20gp), Two Handed, Heavy, Siege",Spread,-,-
 Double Barrelled Firearm,-,-,-,-,x1.4,x4
 Triple Barrelled Firearm,-,-,-,-,x1.7,x10
 Quadruple Barrelled Firearm,-,-,-,-,x2,x16

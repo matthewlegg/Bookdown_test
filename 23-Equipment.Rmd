@@ -49,7 +49,7 @@ Always have a Plan B
 
 Due to their slow reload, it was not uncommon for ranged encounters to quickly devolve into close range brawls. To combat this, bulky firearms often doubled up as improvised melee weapons in a pinch. A one handed firearm can function as an improvised club, and a two handed firearm can serve as an improvised greatclub. For the cost of a dagger (2gp), a knife can be affixed to the firearm, allowing it to function as an improvised dagger (one handed firearms) or spear (two handed firearms). The affixed blade counts as a separate weapon to the Firearm when considering weapon enchantments, infusions and other modifiers.
 
-## Firearms Tables{.panelset}
+## Firearm Tables{.panelset}
 
 ### Small / Medium creatures 
 
@@ -75,6 +75,8 @@ datatable(
 )
 ```
 
+* Hand Cannons stats, including damage type and weapon mastery property, depend on the type of ammunition being used.
+
 ### Large creatures 
 
 ```{r, echo=FALSE}
@@ -99,3 +101,23 @@ datatable(
 )
 ```
 
+* Hand Cannons stats, including damage type and weapon mastery property, depend on the type of ammunition being used.
+
+## Firearm Weapon Properties & Mastery Properties
+
+::: sub-heading2
+Weapon Properties
+:::
+***Ammunition.*** In addition to the range and ammo type, this property now also shows the cost of a single piece of ammunition. Firearms additionally require possession of a powder horn to reload.
+
+***Firearm.*** A Firearm counts as a Simple ranged weapon for the purpose of adding proficiency bonus to attack rolls. A firearm takes one minute to reload, or one utilize action for creatures with Firearm proficiency.
+
+***Siege*** This weapon deals double damage to objects and structures (note: Unless the DM otherwise specifies, inanimate objects and structures auto-fail Strength and Dexterity saving throws).
+
+::: sub-heading2
+Mastery Properties
+:::
+
+***Pierce.*** If the target creature within line of sight succeeds on a dexterity saving throw against this weapon, you can force a secondary target to make a dexterity saving throw if a straight line between yourself and the first target creature also passes through that target. That target benefits from three-quarters cover from this attack. If the secondary target fails their saving throw, they take the full damage of the attack.
+
+***Spread.*** If you target a creature with a dexterity saving throw using this weapon, you can force a secondary target to make a dexterity saving throw if a second creature is within 5 feet of the first and is also within your reach. On a hit, the second creature takes the weapon’s damage, but don’t add your ability modifier to that damage unless that modifier is negative. You can target a second creature with this property only once per turn.

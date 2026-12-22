@@ -103,9 +103,10 @@ becoming-a-ranger
 ranger-class-features
 equipment
 firearms
-firearms-tables
+firearm-tables
 small-medium-creatures
 large-creatures
+firearm-weapon-properties-mastery-properties
 bookdown-tutorial
 usage
 render-book
