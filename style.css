@@ -145,7 +145,7 @@ pre code {
 /* Constrain the table to the main content width */
 .dataTables_wrapper {
   max-width: 100%;
-  font-size: 0.7rem !important;
+  font-size: 0.8rem !important;
   padding: 1px 3px !important;
   height: auto !important;
 }
@@ -153,12 +153,12 @@ pre code {
 .dataTables_wrapper input[type="search"],
 .dataTables_wrapper input[type="text"],
 .dataTables_wrapper select {
-  font-size: 0.7rem !important;
+  font-size: 0.8rem !important;
 }
 
 /* Compact table typography */
 table.dataTable {
-  font-size: 0.7rem !important;
+  font-size: 0.8rem !important;
 }
 
 /* Reduce cell padding */
