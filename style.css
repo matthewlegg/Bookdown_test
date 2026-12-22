@@ -104,3 +104,33 @@ pre code {
   font-size: 1.5rem;
   font-style: italic;
 }
+
+/* Constrain the table to the main content width */
+.dataTables_wrapper {
+  max-width: 100%;
+  font-size: 0.7rem !important;
+  padding: 1px 3px !important;
+  height: auto !important;
+}
+
+.dataTables_wrapper input[type="search"],
+.dataTables_wrapper input[type="text"],
+.dataTables_wrapper select {
+  font-size: 0.7rem !important;
+}
+
+/* Compact table typography */
+table.dataTable {
+  font-size: 0.7rem !important;
+}
+
+/* Reduce cell padding */
+table.dataTable td,
+table.dataTable th {
+  padding: 1px 3px !important;
+}
+
+/* Allow long properties to wrap */
+table.dataTable td {
+  white-space: normal !important;
+}

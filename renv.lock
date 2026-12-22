@@ -679,6 +679,16 @@
       ],
       "Hash": "d526d558be176e9ceb68c3d1e83479b7"
     },
+    "uuid": {
+      "Package": "uuid",
+      "Version": "1.2-2",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "R"
+      ],
+      "Hash": "528fc9e90d70a6a115e21164f37b2c64"
+    },
     "vctrs": {
       "Package": "vctrs",
       "Version": "0.7.3",
@@ -730,6 +740,20 @@
         "graphics"
       ],
       "Hash": "cc2d62c76458d425210d1eb1478b30b4"
+    },
+    "xaringanExtra": {
+      "Package": "xaringanExtra",
+      "Version": "0.8.0",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "htmltools",
+        "jsonlite",
+        "knitr",
+        "utils",
+        "uuid"
+      ],
+      "Hash": "e13b6d3cbb08e856fa73a565c074db40"
     },
     "xfun": {
       "Package": "xfun",

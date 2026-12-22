@@ -24,7 +24,8 @@
 <script src="libs/dt-core-1.13.6/js/jquery.dataTables.min.js"></script><link href="libs/nouislider-7.0.10/jquery.nouislider.min.css" rel="stylesheet">
 <script src="libs/nouislider-7.0.10/jquery.nouislider.min.js"></script><link href="libs/selectize-0.12.0/selectize.bootstrap3.css" rel="stylesheet">
 <script src="libs/selectize-0.12.0/selectize.min.js"></script><link href="libs/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet">
-<script src="libs/crosstalk-1.2.2/js/crosstalk.min.js"></script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+<script src="libs/crosstalk-1.2.2/js/crosstalk.min.js"></script><link href="libs/panelset-0.3.0/panelset.css" rel="stylesheet">
+<script src="libs/panelset-0.3.0/panelset.js"></script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script><script src="script.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.38.0/autocomplete.jquery.min.js" integrity="sha512-GU9ayf+66Xx2TmpxqJpliWbT5PiGYxpaG8rfnBEk1LL8l1KGkRShhngwdXK1UgqhAzWpZHSiYPc09/NwDQIGyg==" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js" integrity="sha512-5CYOlHXGh6QpOFA/TeTylKLWfB3ftPsde7AnmhuitiTX4K5SqCLBeKro6sPS8ilsz1Q4NRx3v8Ko2IBiszzdww==" crossorigin="anonymous"></script><!-- CSS --><style type="text/css">
     
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
@@ -116,23 +117,42 @@
 <div class="sub-heading2">
 <p>Easy to use, hard to master</p>
 </div>
-<p>A loaded firearm is a fairly simple weapon to use, leading to rapid adoption once the weapons became commonplace. Firearms only require simple weapons proficiency to be fired accurately at their normal ranges, while those classes with dedicated Firearm proficiency (e.g. Artificer) gain significant bonuses to reload speed and maintenance.</p>
+<p>A loaded firearm is a fairly simple weapon to use, leading to rapid adoption once the weapons became commonplace. Firearms only require <strong>Simple Weapons proficiency</strong> to be fired accurately at their normal ranges, while those classes with dedicated Firearm proficiency (e.g. Artificer) gain significant bonuses to reload speed and maintenance.</p>
 <div class="sub-heading2">
 <p>Evasion matters, not armor</p>
 </div>
 <p>Even early firearms launched projectiles 5 to 8 times the velocity of a medieval crossbow bolt. The sheer kinetic energy of these projectiles rendered most armor largely obsolete - piercing all but the thickest plate with ease.</p>
-<p>To reflect this, Firearms from this supplement do not use regular to-hit rules as regular weapons do in D&amp;D 5e. Instead, making an attack with a Firearm requires the target to make a Dexterity saving throw, with the DC being equal to 8 + the wielder’s proficiency bonus + the wielder’s Dexterity score (and any magical bonuses), similar to a spell like <a href="https://www.dndbeyond.com/spells/2372-catapult">Catapult</a>. On a success, the shot is evaded. On a fail, the target receives the full damage of the attack. As with most Dexterity saving throws, the save DC is additionally modified by any cover the target benefits from.</p>
+<p>To reflect this, Firearms from this supplement do not use regular to-hit rules as regular weapons do in D&amp;D 5e. Instead, making an attack with a Firearm requires the target to make a <strong>Dexterity saving throw</strong>, with the DC being equal to 8 + the wielder’s proficiency bonus + the wielder’s Dexterity score (and any magical bonuses), similar to a spell like <a href="https://www.dndbeyond.com/spells/2372-catapult">Catapult</a>. On a success, the shot is evaded. On a fail, the target receives the full damage of the attack. As with most Dexterity saving throws, the save DC is additionally modified by any cover the target benefits from.</p>
 <p>Other damage and to-hit bonuses which apply to weapons, such as the Ranger’s Hunter’s Mark or +1 Artificer infusions still apply. If the wielder would have advantage on their attack, this instead poses disadvanage on the target’s Dexterity save, and vice-versa for disadvantage.</p>
 <div class="sub-heading2">
 <p>Reloading is slow and complex</p>
 </div>
-<p>While easy to fire, reloading a firearm is a laborious process, with typical rate of fire for early firearms only reaching one or two volleys per minute. A character possessing a Firearm, powder horn and suitable ammunition can keep a loaded firearm on their person ready to fire when combat starts. However, during combat or times of significant time pressure, a Firearm takes 1 full minute (10 combat rounds) to reload for most characters. If the character has Firearm proficiency (e.g. Artificers), the firearm can be reloaded using the utilize action, aided by the character’s superior skill as well as any modifications or additional tools the character has developed to aid their use. If a Firearm is infused or enchanted with the repeating property, it can be reloaded using a utilize action by any character, without the need for powder or ammunition.</p>
+<p>While easy to fire, reloading a firearm is a laborious process, with typical rate of fire for early firearms only reaching one or two volleys per minute. A character possessing a Firearm, powder horn and suitable ammunition can keep a loaded firearm on their person ready to fire when combat starts. However, during combat or times of significant time pressure, <strong>a Firearm takes 1 full minute (10 combat rounds) to reload</strong> for most characters. If the character has Firearm proficiency (e.g. Artificers), the firearm can be reloaded using the utilize action, aided by the character’s superior skill as well as any modifications or additional tools the character has developed to aid their use. If a Firearm is infused or enchanted with the repeating property, it can be reloaded using a utilize action by any character, without the need for powder or ammunition.</p>
 <p>Due to the stresses of active use, a Firearm recovered on the battlefield or discovered in a treasure hoard without having received proper maintenance has a 70% chance of not functioning due to the firing &amp; reloading mechanism jamming up or being damaged. A character with Firearm or Tinker’s Tools proficiency, and access to an appropriate set of tools can repair such a weapon to working order as part of a short rest.</p>
+<p>Slow reloads can otherwise be mitigated by carrying multiple pre-loaded firearms, or by carrying firearms with multiple independently firing barrels (in this case, each barrel must also be reloaded independently).</p>
 <div class="sub-heading2">
 <p>Always have a Plan B</p>
 </div>
 <p>Due to their slow reload, it was not uncommon for ranged encounters to quickly devolve into close range brawls. To combat this, bulky firearms often doubled up as improvised melee weapons in a pinch. A one handed firearm can function as an improvised club, and a two handed firearm can serve as an improvised greatclub. For the cost of a dagger (2gp), a knife can be affixed to the firearm, allowing it to function as an improvised dagger (one handed firearms) or spear (two handed firearms). The affixed blade counts as a separate weapon to the Firearm when considering weapon enchantments, infusions and other modifiers.</p>
-
+</div>
+<div id="firearms-tables" class="section level2 panelset" number="15.2">
+<h2>
+<span class="header-section-number">15.2</span> Firearms Tables<a class="anchor" aria-label="anchor" href="#firearms-tables"><i class="fas fa-link"></i></a>
+</h2>
+<div id="small-medium-creatures" class="section level3" number="15.2.1">
+<h3>
+<span class="header-section-number">15.2.1</span> Small / Medium creatures<a class="anchor" aria-label="anchor" href="#small-medium-creatures"><i class="fas fa-link"></i></a>
+</h3>
+<div class="datatables html-widget html-fill-item" id="htmlwidget-e2fe6f22814762e043a6" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-e2fe6f22814762e043a6">{"x":{"filter":"none","vertical":false,"data":[["Pistol","Duelling Pistol","Blunderbuss","Musket","Hand Cannon (Ball)","Hand Cannon (Incendiary)","Hand Cannon (Shrapnel)","Double Barrelled Firearm","Triple Barrelled Firearm","Quadruple barrelled Firearm"],["2d6 Piercing","2d10 Piercing","2d8 Piercing","3d8 Piercing","3d12 Bludgeoning","3d8 Fire","3d8 Piercing","-","-","-"],["Firearm, Ammunition (60/240, Shot 5sp), Light","Firearm, Ammunition (80/320, Shot 5sp)","Firearm, Ammunition (30/120, Shot 1gp), Two Handed","Firearm, Ammunition (100/400, Shot 1gp), Two Handed, Heavy","Firearm, Ammunition (80/320, Ball 10gp), Two Handed, Very Heavy, Siege","Firearm, Ammunition (80/320, Bomb 25gp), Two Handed, Very Heavy","Firearm, Ammunition (80/320, Shrapnel 20gp), Two Handed, Very Heavy","-","-","-"],["Vex","Sap","Spread","Pierce","Pierce","Push","Spread","-","-","-"],["3lb.","5lb.","12lb.","16lb.","40lb.","-","-","x1.4","x1.7","x2"],["150gp","250gp.","400gp","500gp","1000gp","-","-","x4","x10","x16"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Damage<\/th>\n      <th>Properties<\/th>\n      <th>Mastery<\/th>\n      <th>Weight<\/th>\n      <th>Cost<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"scrollX":true,"autoWidth":false,"paging":false,"searching":false,"info":false,"ordering":false,"lengthChange":false,"columnDefs":[{"name":"Name","targets":0},{"name":"Damage","targets":1},{"name":"Properties","targets":2},{"name":"Mastery","targets":3},{"name":"Weight","targets":4},{"name":"Cost","targets":5}],"order":[],"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+</div>
+<div id="large-creatures" class="section level3" number="15.2.2">
+<h3>
+<span class="header-section-number">15.2.2</span> Large creatures<a class="anchor" aria-label="anchor" href="#large-creatures"><i class="fas fa-link"></i></a>
+</h3>
+<div class="datatables html-widget html-fill-item" id="htmlwidget-37f3ae7046f9bf5bec9c" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-37f3ae7046f9bf5bec9c">{"x":{"filter":"none","vertical":false,"data":[["Pistol","Duelling Pistol","Blunderbuss","Musket","Hand Cannon (Ball)","Hand Cannon (Incendiary)","Hand Cannon (Shrapnel)","Double Barrelled Firearm","Triple Barrelled Firearm","Quadruple barrelled Firearm"],["2d6 Piercing","2d10 Piercing","2d8 Piercing","3d8 Piercing","3d12 Bludgeoning","3d8 Fire","3d8 Piercing","-","-","-"],["Firearm, Ammunition (60/240, Shot 5sp), Light","Firearm, Ammunition (80/320, Shot 5sp), Light","Firearm, Ammunition (30/120, Shot 1gp)","Firearm, Ammunition (100/400, Shot 1gp)","Firearm, Ammunition (80/320, Ball 10gp), Two Handed, Heavy, Siege","Firearm, Ammunition (80/320, Bomb 25gp), Two Handed, Heavy","Firearm, Ammunition (80/320, Shrapnel 20gp), Two Handed, Heavy","-","-","-"],["Vex","Sap","Spread","Pierce","Pierce","Push","Spread","-","-","-"],["3lb.","5lb.","12lb.","16lb.","40lb.","-","-","x1.4","x1.7","x2"],["150gp","250gp.","400gp","500gp","1000gp","-","-","x4","x10","x16"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Damage<\/th>\n      <th>Properties<\/th>\n      <th>Mastery<\/th>\n      <th>Weight<\/th>\n      <th>Cost<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"scrollX":true,"autoWidth":false,"paging":false,"searching":false,"info":false,"ordering":false,"lengthChange":false,"columnDefs":[{"name":"Name","targets":0},{"name":"Damage","targets":1},{"name":"Properties","targets":2},{"name":"Mastery","targets":3},{"name":"Weight","targets":4},{"name":"Cost","targets":5}],"order":[],"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+</div>
 </div>
 </div>
   <div class="chapter-nav">
@@ -143,6 +163,12 @@
       <ul class="nav navbar-nav">
 <li><a class="nav-link" href="#equipment"><span class="header-section-number">15</span> Equipment</a></li>
 <li><a class="nav-link" href="#firearms"><span class="header-section-number">15.1</span> Firearms</a></li>
+<li>
+<a class="nav-link" href="#firearms-tables"><span class="header-section-number">15.2</span> Firearms Tables</a><ul class="nav navbar-nav">
+<li><a class="nav-link" href="#small-medium-creatures"><span class="header-section-number">15.2.1</span> Small / Medium creatures</a></li>
+<li><a class="nav-link" href="#large-creatures"><span class="header-section-number">15.2.2</span> Large creatures</a></li>
+</ul>
+</li>
 </ul>
 
       <div class="book-extra">

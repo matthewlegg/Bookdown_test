@@ -60,5 +60,6 @@ library(DT)
 library(dplyr)
 library(readr)
 library(knitr)
+library(xaringanExtra)
 
 ```
