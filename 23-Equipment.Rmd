@@ -6,7 +6,7 @@ xaringanExtra::use_panelset()
 
 ## Firearms
 
-5.5e introduces firearms into the base weaons list for characters. However, their implementation essentially puts them as expensive, short range but higher damage versions of crossbows, completely ignoring their very distinct features and tactical niche the weapons held when they were first introduced in the late medieval period. These rules overhaul the 5.5e implementation in favor of emphasizing these differences.
+5.5e introduces firearms into the base weapons list for characters. However, their implementation essentially puts them as expensive, short range but higher damage versions of crossbows, completely ignoring their very distinct features and tactical niche the weapons held when they were first introduced in the late medieval period. These rules overhaul the 5.5e implementation in favor of emphasizing these differences.
 
 Historically, real early firearms:
 
