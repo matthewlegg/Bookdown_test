@@ -52,6 +52,8 @@ Then an intro covering what this book is and how to use it
 - Strong varied archetypes unlike any other setting
 - A mix of familiar settings from the likes of Arthurian Legend, Norse Mythology, Tolkeinien fantasy, and classic D&D flavour, mixed in with references from videogames and other pop culture, and totally original ideas, all combined together
 
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
 ```{r, echo=FALSE, include=FALSE}
 
 library(DT)
