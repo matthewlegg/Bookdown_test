@@ -26,6 +26,8 @@ For campaigns using these rules, the following Weapon properties are added or ch
 
 ***Cover.*** These shields grant their shield bonus as a cover bonus to the wearer's dexterity saving throws (and anyone hiding directly behind them).
 
+***Draw.*** For ranged weapons with the draw property, you can choose to add your strength modifier to damage roles instead of the usual dexterity modifier.
+
 ***Grappler.*** You can grapple an enemy with this weapon, and have advantage on weapon attacks vs foes grappled with it. (Check this one with 5.5e rules)
 
 ***Heavy.*** A creature has disadvantage on attacks using a heavy weapon unless they are at least Medium size and have a strength score of 13 or more.
@@ -142,7 +144,6 @@ datatable(
 
 The simplest and often cheapest weapons you can find. They are rarely subtle, but can be devastating in the hands of a sufficiently strong opponent.
 
-
 #### Small / Medium creatures
 
 ```{r, echo=FALSE}
@@ -213,15 +214,231 @@ datatable(
 )
 ```
 
-### Cleaving Weapons
+### Cleaving Weapons {.panelset}
 
-### Pointed Weapons
+These weapons typically evolved from more mundane uses as tools and farming implements. In many ways their militarised equivalents are just as effective as a typical hatchet or woodsman’s axe would be in these tasks.
 
-### Ranged Weapons
+#### Small / Medium creatures
 
-### Defensive Weapons
+```{r, echo=FALSE}
 
-### Misc. Weapons
+datatable(
+  Weapons %>%
+    filter(Table == "Cleaving Weapons") %>%
+    mutate (Proficiency = paste(Proficiency1, Table)) %>%
+    rename(
+      Damage = Damage1,
+      Properties = Properties1,
+      Weight = Weight1,
+      Cost = Cost1
+           ) %>%
+    select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+#### Large creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Weapons %>%
+    filter(Table == "Cleaving Weapons") %>%
+    mutate (Proficiency = paste(Proficiency2, Table)) %>%
+    rename(
+      Damage = Damage2,
+      Properties = Properties2,
+      Weight = Weight2,
+      Cost = Cost1
+           ) %>%
+    select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+### Pointed Weapons {.panelset}
+
+One of the most important weapons for organised warfare, spears and polearms come in a variety of shapes and sizes. The Haft of these weapons often double up as clubs should the enemy get too close.
+
+#### Small / Medium creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Weapons %>%
+    filter(Table == "Pointed Weapons") %>%
+    mutate (Proficiency = paste(Proficiency1, Table)) %>%
+    rename(
+      Damage = Damage1,
+      Properties = Properties1,
+      Weight = Weight1,
+      Cost = Cost1
+           ) %>%
+    select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+#### Large creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Weapons %>%
+    filter(Table == "Pointed Weapons") %>%
+    mutate (Proficiency = paste(Proficiency2, Table)) %>%
+    rename(
+      Damage = Damage2,
+      Properties = Properties2,
+      Weight = Weight2,
+      Cost = Cost1
+           ) %>%
+    select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+### Ranged Weapons {.panelset}
+
+Ranging from a simple sling to a hand held cannon, ranged weapons by far vary the most in their construction
+
+#### Small / Medium creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Weapons %>%
+    filter(Table == "Ranged Weapons") %>%
+    mutate (Proficiency = paste(Proficiency1, Table)) %>%
+    rename(
+      Damage = Damage1,
+      Properties = Properties1,
+      Weight = Weight1,
+      Cost = Cost1
+           ) %>%
+    select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+#### Large creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Weapons %>%
+    filter(Table == "Ranged Weapons") %>%
+    mutate (Proficiency = paste(Proficiency2, Table)) %>%
+    rename(
+      Damage = Damage2,
+      Properties = Properties2,
+      Weight = Weight2,
+      Cost = Cost1
+           ) %>%
+    select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+### Defensive Weapons {.panelset}
+
+### Misc. Weapons {.panelset}
 
 monk weapons inc. iron fan
 
