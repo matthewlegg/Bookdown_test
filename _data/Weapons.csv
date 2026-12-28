@@ -1,0 +1,24 @@
+Name,Proficiency1,Damage1,Properties1,Proficiency2,Damage2,Properties2,Mastery,Weight1,Cost1,Weight2,Cost2,Table
+Dagger,Simple,1d4 Piercing/Slashing,"Finesse, Light, Thrown (20/60)",Simple,1d4 Piercing/Slashing,"Finesse, Light, Thrown (20/60)",Nick,1lb.,2gp,1lb.,2gp,Bladed Weapons
+Falchion / Machete,Simple,1d6 Slashing,-,Simple,1d6 Slashing,Light,Vex,2lb.,5gp,2lb.,5gp,Bladed Weapons
+Shortsword,Martial,1d6 Piercing/Slashing,Light,Simple,1d6 Piercing/Slashing,"Finesse, Light, Thrown (20/60)",Vex,2lb.,10gp,2lb.,10gp,Bladed Weapons
+Scimitar / Cutlass,Martial,1d6 Slashing,"Finesse, Light",Simple,1d6 Slashing,"Finesse, Light",Nick,2lb.,25gp,2lb.,25gp,Bladed Weapons
+Rapier / Broadsword,Martial,1d8 Piercing/Slashing,Finesse,Martial,1d8 Piercing/Slashing,"Finesse, Light",Vex,2lb.,25gp,2lb.,25gp,Bladed Weapons
+Longsword,Martial,1d8 Piercing/Slashing,Versatile (1d10),Martial,1d10 Piercing/Slashing,-,Sap,3lb.,25gp,3lb.,25gp,Bladed Weapons
+Glaive / Billhook,Martial,1d10 Slashing,"Heavy, Reach, Two Handed",Martial,1d10 Slashing,"Reach, Versatile (1d12)",Graze,6lb.,30gp,6lb.,30gp,Bladed Weapons
+Greatsword,Martial,2d6 Piercing/Slashing,"Heavy, Two Handed",Martial,2d6 Piercing/Slashing,Versatile (2d8),Graze,6lb.,50gp,6lb.,50gp,Bladed Weapons
+Great Glaive / Swordstaff,Martial,2d6 Slashing,"Very Heavy, Reach, Two Handed",Martial,2d8 Slashing,"Heavy, Reach, Two Handed",Graze,12lb.,80gp,12lb.,80gp,Bladed Weapons
+Giant Sword,Martial,2d8 Slashing,"Very Heavy, Two Handed",Martial,2d10 Slashing,"Heavy, Two Handed",Graze,12lb.,200gp,12lb.,200gp,Bladed Weapons
+Unarmed,Simple,1 Bludgeoning,"Light, Unarmed Strike",Simple,1d4 Bludgeoning,"Light, Unarmed Strike",,-,-,-,-,Bludgeoning Weapons
+Club,Simple,1d4 Bludgeoning,Light,Simple,1d4 Bludgeoning,"Light, Thrown (20/60)",,2lb.,1sp,2lb.,1sp,Bludgeoning Weapons
+Light Hammer,Simple,1d6 Bludgeoning,"Light, Thrown (20/60)",Simple,1d6 Bludgeoning,"Light, Thrown (20/60)",,2lb.,2gp,2lb.,2gp,Bludgeoning Weapons
+Mace,Simple,1d6 Bludgeoning,-,Simple,1d6 Bludgeoning,Light,,4lb.,5gp,4lb.,5gp,Bludgeoning Weapons
+Quarterstaff,Simple,1d6 Bludgeoning,Versatile (d8),Simple,1d8 Bludgeoning,-,,4lb.,2sp,4lb.,2sp,Bludgeoning Weapons
+Greatclub,Simple,1d8 Bludgeoning,Two Handed,Simple,1d8 Bludgeoning,Versatile (d10),,10lb.,2sp,10lb.,2sp,Bludgeoning Weapons
+Morningstar / Flail,Martial,1d8 Bludgeoning/Piercing,-,Simple,1d8 Bludgeoning/Piercing,Light,,4lb.,15gp,4lb.,15gp,Bludgeoning Weapons
+Warhammer,Martial,1d8 Bludgeoning,Versatile (d10),Martial,1d10 Bludgeoning,-,,4lb.,20gp,4lb.,20gp,Bludgeoning Weapons
+Giant Club,Martial,1d10 Bludgeoning,"Heavy, Two Handed",Martial,1d10 Bludgeoning,Versatile (1d12),,18lb.,1gp,18lb.,1gp,Bludgeoning Weapons
+Maul,Martial,2d6 Bludgeoning,"Heavy, Two Handed",Martial,2d6 Bludgeoning,Versatile (2d8),,10lb.,25gp,10lb.,25gp,Bludgeoning Weapons
+Greatstaff,Martial,1d10 Bludgeoning,"Very Heavy, Reach, Two Handed",Martial,2d6 Bludgeoning,"Heavy, Reach, Two Handed",,18lb.,20gp,18lb.,20gp,Bludgeoning Weapons
+Lucern Hammer,Martial,1d12 Bludgeoning/Piercing,"Very Heavy, Reach, Two Handed",Martial,2d8 Bludgeoning/Piercing,"Heavy, Reach, Two Handed",,12lb.,100gp,12lb.,100gp,Bludgeoning Weapons
+Great Hammer,Martial,2d8 Bludgeoning,"Very Heavy, Two Handed",Martial,2d10 Bludgeoning,"Heavy, Two Handed",,20lb.,100gp,20lb.,100gp,Bludgeoning Weapons

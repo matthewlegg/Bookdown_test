@@ -17,7 +17,7 @@ Heliana's: [Cyclopian (AKA Nothic),](https://www.dndbeyond.com/species/1882285-c
 ## Notes on Character Size {#large-races}
 
 ::: center-img
-![Approximate size chart based on average heights for each race](_images/Height%20Chart.png){width="100%"}
+![Approximate size chart based on average heights for each race](_images/Height Chart.png){width="100%"}
 :::
 
 \
