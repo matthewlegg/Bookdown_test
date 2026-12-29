@@ -113,6 +113,12 @@ pre code {
   color: grey;
 }
 
+.grey-annotation-small {
+  font-style: italic;
+  font-size: 0.8rem;
+  color: grey;
+}
+
 .center-img {
   text-align: center;
   font-style: italic;

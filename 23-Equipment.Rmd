@@ -28,13 +28,13 @@ For campaigns using these rules, the following Weapon properties are added or ch
 
 ***Draw.*** For ranged weapons with the draw property, you can choose to add your strength modifier to damage roles instead of the usual dexterity modifier.
 
-***Grappler.*** You can grapple an enemy with this weapon, and have advantage on weapon attacks vs foes grappled with it. (Check this one with 5.5e rules)
+***Grappler.*** You can initiate a grapple on an enemy with this weapon, and have advantage on weapon attacks vs foes grappled with it.
 
 ***Heavy.*** A creature has disadvantage on attacks using a heavy weapon unless they are at least Medium size and have a strength score of 13 or more.
 
 ***Long Reach.*** This weapon has a reach of 15ft, but attacks with it suffer from disadvantage against targets within 5ft.
 
-***Modifiable (X).*** This weapon comes in variants which deal increased damage. These variants cost 4x the base cost of the item and weigh 50% more. X denotes the increased damage of the modified version.
+***Modifiable (X).*** This weapon comes in variants which deal increased damage. These variants cost 4x the base cost of the item and weigh 50% more. X denotes the increased damage of the modified version, which can be any of bludgeoning, piercing or slashing (chosen when the item is crafted, modified or purchased).
 
 ***Unarmed Strike.*** These weapons may be used to make unarmed strikes, and do not use up one or both of your hands when worn.
 
@@ -117,7 +117,7 @@ datatable(
       Damage = Damage2,
       Properties = Properties2,
       Weight = Weight2,
-      Cost = Cost1
+      Cost = Cost2
            ) %>%
     select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
   extensions = "RowGroup",
@@ -191,7 +191,7 @@ datatable(
       Damage = Damage2,
       Properties = Properties2,
       Weight = Weight2,
-      Cost = Cost1
+      Cost = Cost2
            ) %>%
     select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
   extensions = "RowGroup",
@@ -265,7 +265,7 @@ datatable(
       Damage = Damage2,
       Properties = Properties2,
       Weight = Weight2,
-      Cost = Cost1
+      Cost = Cost2
            ) %>%
     select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
   extensions = "RowGroup",
@@ -339,7 +339,7 @@ datatable(
       Damage = Damage2,
       Properties = Properties2,
       Weight = Weight2,
-      Cost = Cost1
+      Cost = Cost2
            ) %>%
     select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
   extensions = "RowGroup",
@@ -364,7 +364,7 @@ datatable(
 
 ### Ranged Weapons {.panelset}
 
-Ranging from a simple sling to a hand held cannon, ranged weapons by far vary the most in their construction
+Ranging from a simple blowdart to a hand held ballista, ranged weapons by far vary the most in their design complexity and stopping power.
 
 #### Small / Medium creatures
 
@@ -413,7 +413,7 @@ datatable(
       Damage = Damage2,
       Properties = Properties2,
       Weight = Weight2,
-      Cost = Cost1
+      Cost = Cost2
            ) %>%
     select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
   extensions = "RowGroup",
@@ -438,9 +438,164 @@ datatable(
 
 ### Defensive Weapons {.panelset}
 
+Shields & Armor, though typically thought of as purely defensive, is just as important of an offensive tool as your weaponry. You can chain attacks with these items when using the attack action just as you would with any other held weapon, so long as you have the appropriate armor and weapon proficiency.
+
+
+#### Small / Medium creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Weapons %>%
+    filter(Table == "Defensive Weapons") %>%
+    mutate (Proficiency = paste(Proficiency1, Table)) %>%
+    rename(
+      Damage = Damage1,
+      Properties = Properties1,
+      Weight = Weight1,
+      Cost = Cost1
+           ) %>%
+    select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+
+::: grey-annotation-small
+- Note, donning or doffing a shield requires a Utilize action, except for the Buckler, which can be drawn as part of the attack action or with your one free object interact during your turn.
+- Because defensive weaponry is worn instead of held, they come in different sizes and thus have different weights and costs for Small/Medium and Large creatures.
+:::
+
+#### Large creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Weapons %>%
+    filter(Table == "Defensive Weapons") %>%
+    mutate (Proficiency = paste(Proficiency2, Table)) %>%
+    rename(
+      Damage = Damage2,
+      Properties = Properties2,
+      Weight = Weight2,
+      Cost = Cost2
+           ) %>%
+    select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+::: grey-annotation-small
+- Note, donning or doffing a shield requires a Utilize action, except for the Buckler, which can be drawn as part of the attack action or with your one free object interact during your turn.
+- Because defensive weaponry is worn instead of held, they come in different sizes and thus have different weights and costs for Small/Medium and Large creatures.
+:::
+
 ### Misc. Weapons {.panelset}
 
-monk weapons inc. iron fan
+Weapons that don't fit into the other categories, mostly because they're either very niche, rare or used exclusively by certain orders of monks (speak to your DM if you think your character would be proficient in these weapons).
+
+
+#### Small / Medium creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Weapons %>%
+    filter(Table == "Misc Weapons") %>%
+    mutate (Proficiency = paste(Proficiency1, Table)) %>%
+    rename(
+      Damage = Damage1,
+      Properties = Properties1,
+      Weight = Weight1,
+      Cost = Cost1
+           ) %>%
+    select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+#### Large creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Weapons %>%
+    filter(Table == "Misc Weapons") %>%
+    mutate (Proficiency = paste(Proficiency2, Table)) %>%
+    rename(
+      Damage = Damage2,
+      Properties = Properties2,
+      Weight = Weight2,
+      Cost = Cost2
+           ) %>%
+    select(Name, Damage, Properties, Mastery, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
 
 ## Firearms
 
@@ -518,8 +673,10 @@ datatable(
 )
 ```
 
+::: grey-annotation-small
 - *Hand Cannons stats, including range, damage type and weapon mastery property, depend on the type of ammunition being used.*
 - *Due to their increased cost and rarity, you cannot start with a firearm as part of your starting gear at level 1*
+:::
 
 ### Large creatures
 
@@ -541,8 +698,10 @@ datatable(
 )
 ```
 
+::: grey-annotation-small
 - *Hand Cannons stats, including range, damage type and weapon mastery property, depend on the type of ammunition being used.*
 - *Due to their increased cost and rarity, you cannot start with a firearm as part of your starting gear at level 1*
+:::
 
 ## Firearm Weapon Properties & Mastery Properties
 
