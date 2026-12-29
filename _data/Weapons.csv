@@ -53,7 +53,7 @@ Shortbow,Vex,Simple,1d6 Piercing,"Ammunition (80/320, Arrow 5cp), Draw",Simple,1
 Light Crossbow,Slow,Simple,1d8 Piercing,"Ammunition (80/320, Bolt 5cp), Loading, Two Handed",Simple,1d8 Piercing,"Ammunition (80/320, Bolt 5cp), Light, Loading",5lb.,50gp,5lb.,50gp,Ranged Weapons
 Hand Crossbow,Vex,Martial,1d6 Piercing,"Ammunition (30/120, Bolt 5cp), Light, Loading",Simple,1d6 Piercing,"Ammunition (30/120, Bolt 5cp), Light, Loading",3lb.,75gp,3lb.,75gp,Ranged Weapons
 Recurve Bow,Vex,Martial,1d8 Piercing,"Ammunition (120/480, Arrow 5cp), Draw",Simple,1d8 Piercing,"Ammunition (120/480, Arrow 5cp), Draw",3lb.,50gp,3lb.,50gp,Ranged Weapons
-Heavy Crossbow,Push,Martial,1d10 Piercing,"Heavy, Ammunition (100/400, Bolt 5cp), Loading, Two Handed",Simple,1d10 Piercing,"Ammunition (100/400, Bolt 5cp), Loading, Two Handed",18lb.,100gp,18lb.,100gp,Ranged Weapons
+Heavy Crossbow,Push,Martial,1d12 Piercing,"Heavy, Ammunition (100/400, Bolt 5cp), Loading, Two Handed",Simple,1d12 Piercing,"Ammunition (100/400, Bolt 5cp), Loading, Two Handed",18lb.,100gp,18lb.,100gp,Ranged Weapons
 Longbow,Slow,Martial,1d10 Piercing,"Heavy, Ammunition (150/600, Arrow 1sp), Draw",Martial,1d10 Piercing,"Ammunition (150/600, Arrow 1sp), Draw",5lb.,100gp,5lb.,100gp,Ranged Weapons
 Greatbow,Push,Martial,1d12 Piercing,"Very Heavy, Ammunition (200/800, Arrow 2sp), Draw",Martial,1d12 Piercing,"Heavy, Ammunition (200/800, Arrow 2sp), Draw",6lb.,200gp,6lb.,200gp,Ranged Weapons
 Giant Crossbow,Push,Martial,2d8 Piercing,"Very Heavy, Ammunition (150/600, Harpoon 5sp), Loading, Two Handed",Martial,2d8 Piercing,"Heavy, Ammunition (150/600, Harpoon 5sp), Loading, Two Handed",36lb.,400gp,36lb.,400gp,Ranged Weapons
