@@ -28,3 +28,20 @@ document.addEventListener("DOMContentLoaded", function() {
   });
 
 });
+
+//Code to make tabs default open with number 2 if there are 3 
+//(e.g. small, medium, large)
+
+document.addEventListener("DOMContentLoaded", function() {
+
+  document.querySelectorAll(".panelset").forEach(function(panelset) {
+
+    const tabs = panelset.querySelectorAll(".panel-tabs .panel-tab");
+
+    if (tabs.length === 3) {
+      tabs[1].click();
+    }
+
+  });
+
+});
