@@ -70,7 +70,7 @@ Weapons <- read.csv("_data/Weapons.csv", fileEncoding = "Windows-1252")
 
 Swords are generally both the most expensive and versatile weapons, able to be employed to cut, pierce or bludgeon a foe depending on how they are used, though are generally most effective at only one of those. 							
 
-#### Small / Medium creatures
+#### Small / Medium Creatures
 
 ```{r, echo=FALSE}
 
@@ -105,7 +105,7 @@ datatable(
 )
 ```
 
-#### Large creatures
+#### Large Creatures
 
 ```{r, echo=FALSE}
 
@@ -144,7 +144,7 @@ datatable(
 
 The simplest and often cheapest weapons you can find. They are rarely subtle, but can be devastating in the hands of a sufficiently strong opponent.
 
-#### Small / Medium creatures
+#### Small / Medium Creatures
 
 ```{r, echo=FALSE}
 
@@ -179,7 +179,7 @@ datatable(
 )
 ```
 
-#### Large creatures
+#### Large Creatures
 
 ```{r, echo=FALSE}
 
@@ -218,7 +218,7 @@ datatable(
 
 These weapons typically evolved from more mundane uses as tools and farming implements. In many ways their militarised equivalents are just as effective as a typical hatchet or woodsman’s axe would be in these tasks.
 
-#### Small / Medium creatures
+#### Small / Medium Creatures
 
 ```{r, echo=FALSE}
 
@@ -253,7 +253,7 @@ datatable(
 )
 ```
 
-#### Large creatures
+#### Large Creatures
 
 ```{r, echo=FALSE}
 
@@ -292,7 +292,7 @@ datatable(
 
 One of the most important weapons for organised warfare, spears and polearms come in a variety of shapes and sizes. The Haft of these weapons often double up as clubs should the enemy get too close.
 
-#### Small / Medium creatures
+#### Small / Medium Creatures
 
 ```{r, echo=FALSE}
 
@@ -327,7 +327,7 @@ datatable(
 )
 ```
 
-#### Large creatures
+#### Large Creatures
 
 ```{r, echo=FALSE}
 
@@ -366,7 +366,7 @@ datatable(
 
 Ranging from a simple blowdart to a hand held ballista, ranged weapons by far vary the most in their design complexity and stopping power.
 
-#### Small / Medium creatures
+#### Small / Medium Creatures
 
 ```{r, echo=FALSE}
 
@@ -401,7 +401,7 @@ datatable(
 )
 ```
 
-#### Large creatures
+#### Large Creatures
 
 ```{r, echo=FALSE}
 
@@ -441,7 +441,7 @@ datatable(
 Shields & Armor, though typically thought of as purely defensive, is just as important of an offensive tool as your weaponry. You can chain attacks with these items when using the attack action just as you would with any other held weapon, so long as you have the appropriate armor and weapon proficiency.
 
 
-#### Small / Medium creatures
+#### Small / Medium Creatures
 
 ```{r, echo=FALSE}
 
@@ -482,7 +482,7 @@ datatable(
 - Because defensive weaponry is worn instead of held, they come in different sizes and thus have different weights and costs for Small/Medium and Large creatures.
 :::
 
-#### Large creatures
+#### Large Creatures
 
 ```{r, echo=FALSE}
 
@@ -527,7 +527,7 @@ datatable(
 Weapons that don't fit into the other categories, mostly because they're either very niche, rare or used exclusively by certain orders of monks (speak to your DM if you think your character would be proficient in these weapons).
 
 
-#### Small / Medium creatures
+#### Small / Medium Creatures
 
 ```{r, echo=FALSE}
 
@@ -562,7 +562,7 @@ datatable(
 )
 ```
 
-#### Large creatures
+#### Large Creatures
 
 ```{r, echo=FALSE}
 
@@ -653,7 +653,7 @@ Firearms <- read.csv("_data/Firearms.csv", fileEncoding = "Windows-1252")
 ![Pick your boomstick](_images/Firearms.jpg){width="70%"}
 :::
 
-### Small / Medium creatures
+### Small / Medium Creatures
 
 ```{r, echo=FALSE}
 
@@ -678,7 +678,7 @@ datatable(
 - *Due to their increased cost and rarity, you cannot start with a firearm as part of your starting gear at level 1*
 :::
 
-### Large creatures
+### Large Creatures
 
 ```{r, echo=FALSE}
 
@@ -716,3 +716,234 @@ datatable(
 ***Pierce.*** If the target creature within line of sight succeeds on a dexterity saving throw against this weapon, you can force a secondary target to make a dexterity saving throw if a straight line between yourself and the first target creature also passes through that target. That target benefits from three-quarters cover from this attack. If the secondary target fails their saving throw, they take the full damage of the attack.
 
 ***Spread.*** If you target a creature with a dexterity saving throw using this weapon, you can force a secondary target to make a dexterity saving throw if a second creature is within 5 feet of the first and is also within your reach. On a hit, the second creature takes the weapon’s damage, but don’t add your ability modifier to that damage unless that modifier is negative. You can target a second creature with this property only once per turn.
+
+## Armor
+
+## Armor Types
+
+### Standard Armor Types
+
+### Reinforced (Proofed) Armor
+
+***Half-Proofed.*** This armor has been thickened and reinforced to withstand most projectile and small-arms fire. A creature wearing a Half-Proofed set of armor is resistant to piercing damage from one-handed firearms and blunderbuss, as well as most small or tiny projectiles such as all forms of arrows and bolts, thrown daggers, javelins and spears. This does not grant resistance to piercing damage from melee attacks, musket-fire, or large projectiles such as ballista bolts.
+
+***Full-Proofed.*** This armor has been thickened and battle tested to fully withstand musket-fire and is nigh-impervious to typical non-magical weaponry. A creature wearing a Full-proofed set of armor has resistance to all forms of piercing and slashing damage.
+
+### Monster Hide & Scale Armors
+
+e.g. Giant Crocodile / Alligator, Giant Scorpion, Giant Crab, Giant Turtle, Ankheg, Bulette, Drake, Wyvern, Basilisk, Dragonhide, Dragonscale
+
+## Armor Tables
+
+### Standard Issue Armors {.panelset}
+
+```{r, echo=FALSE}
+
+Armor <- read.csv("_data/Armor.csv", fileEncoding = "Windows-1252", check.names = FALSE)
+
+```
+
+#### Small Creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Armor %>%
+    filter(Table == "Armor") %>%
+    mutate (Proficiency = paste(`Armor Type`, Table)) %>%
+    rename(
+      Weight = Weight1,
+      Cost = Cost1
+           ) %>%
+    select(Name, `Armor Class (AC)`, `Strength Requirement`, `Stealth Checks`, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+#### Medium Creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Armor %>%
+    filter(Table == "Armor") %>%
+    mutate (Proficiency = paste(`Armor Type`, Table)) %>%
+    rename(
+      Weight = Weight2,
+      Cost = Cost2
+           ) %>%
+    select(Name, `Armor Class (AC)`, `Strength Requirement`, `Stealth Checks`, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+
+#### Large Creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Armor %>%
+    filter(Table == "Armor") %>%
+    mutate (Proficiency = paste(`Armor Type`, Table)) %>%
+    rename(
+      Weight = Weight3,
+      Cost = Cost3
+           ) %>%
+    select(Name, `Armor Class (AC)`, `Strength Requirement`, `Stealth Checks`, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+
+### Reinforced / Proofed Armors {.panelset}
+
+
+#### Small Creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Armor %>%
+    filter(Table == "Reinforced") %>%
+    mutate (Proficiency = paste(Table, `Armor Type`)) %>%
+    rename(
+      Weight = Weight1,
+      Cost = Cost1
+           ) %>%
+    select(Name, `Armor Class (AC)`, `Strength Requirement`, `Stealth Checks`, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+#### Medium Creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Armor %>%
+    filter(Table == "Reinforced") %>%
+    mutate (Proficiency = paste(Table, `Armor Type`)) %>%
+    rename(
+      Weight = Weight2,
+      Cost = Cost2
+           ) %>%
+    select(Name, `Armor Class (AC)`, `Strength Requirement`, `Stealth Checks`, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+
+
+#### Large Creatures
+
+```{r, echo=FALSE}
+
+datatable(
+  Armor %>%
+    filter(Table == "Reinforced") %>%
+    mutate (Proficiency = paste(Table, `Armor Type`)) %>%
+    rename(
+      Weight = Weight3,
+      Cost = Cost3
+           ) %>%
+    select(Name, `Armor Class (AC)`, `Strength Requirement`, `Stealth Checks`, Weight, Cost, Proficiency),
+  extensions = "RowGroup",
+  options = list(
+    scrollX = TRUE,
+    autoWidth = FALSE,
+    paging = FALSE,
+    searching = FALSE,
+    info = FALSE,
+    ordering = FALSE,
+    lengthChange = FALSE,
+    rowGroup = list(
+    dataSrc = 6),
+    columnDefs = list(
+      list(
+        targets = 6, visible = FALSE)
+    )
+  ),
+  rownames = FALSE
+)
+```
+

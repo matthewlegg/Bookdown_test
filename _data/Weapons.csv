@@ -53,8 +53,8 @@ Shortbow,Vex,Simple,1d6 Piercing,"Ammunition (80/320, Arrow 5cp), Draw",Simple,1
 Light Crossbow,Slow,Simple,1d8 Piercing,"Ammunition (80/320, Bolt 5cp), Loading, Two Handed",Simple,1d8 Piercing,"Ammunition (80/320, Bolt 5cp), Light, Loading",5lb.,50gp,5lb.,50gp,Ranged Weapons
 Hand Crossbow,Vex,Martial,1d6 Piercing,"Ammunition (30/120, Bolt 5cp), Light, Loading",Simple,1d6 Piercing,"Ammunition (30/120, Bolt 5cp), Light, Loading",3lb.,75gp,3lb.,75gp,Ranged Weapons
 Recurve Bow,Vex,Martial,1d8 Piercing,"Ammunition (120/480, Arrow 5cp), Draw",Simple,1d8 Piercing,"Ammunition (120/480, Arrow 5cp), Draw",3lb.,50gp,3lb.,50gp,Ranged Weapons
-Heavy Crossbow,Push,Martial,1d12 Piercing,"Heavy, Ammunition (100/400, Bolt 5cp), Loading, Two Handed",Simple,1d12 Piercing,"Ammunition (100/400, Bolt 5cp), Loading, Two Handed",18lb.,100gp,18lb.,100gp,Ranged Weapons
 Longbow,Slow,Martial,1d10 Piercing,"Heavy, Ammunition (150/600, Arrow 1sp), Draw",Martial,1d10 Piercing,"Ammunition (150/600, Arrow 1sp), Draw",5lb.,100gp,5lb.,100gp,Ranged Weapons
+Heavy Crossbow,Push,Martial,1d12 Piercing,"Heavy, Ammunition (100/400, Bolt 5cp), Loading, Two Handed",Simple,1d12 Piercing,"Ammunition (100/400, Bolt 5cp), Loading, Two Handed",18lb.,100gp,18lb.,100gp,Ranged Weapons
 Greatbow,Push,Martial,1d12 Piercing,"Very Heavy, Ammunition (200/800, Arrow 2sp), Draw",Martial,1d12 Piercing,"Heavy, Ammunition (200/800, Arrow 2sp), Draw",6lb.,200gp,6lb.,200gp,Ranged Weapons
 Giant Crossbow,Push,Martial,2d8 Piercing,"Very Heavy, Ammunition (150/600, Harpoon 5sp), Loading, Two Handed",Martial,2d8 Piercing,"Heavy, Ammunition (150/600, Harpoon 5sp), Loading, Two Handed",36lb.,400gp,36lb.,400gp,Ranged Weapons
 Gauntlet(s),N/A,Medium Armor,1d4 Bludgeoning,"Light, Modifiable (d6), Unarmed Strike",Medium Armor,1d6 Bludgeoning,"Light, Modifiable (d8), Unarmed Strike",4lb.,50gp (each),8lb.,200gp (each),Defensive Weapons
@@ -71,7 +71,7 @@ Whip,Slow,Martial,1d4 Slashing,"Finesse, Reach",Martial,1d4 Slashing,"Finesse, L
 Man-Catcher,Sap,Martial,1d6 Piercing,"Heavy, Grappler, Reach, Two Handed",Martial,1d6 Piercing,"Grappler, Reach, Versatile (1d8)",8lb.,20gp,8lb.,20gp,Misc Weapons
 War Fan / Tessen,Sap,Exotic / Monk,1d4 Bludgeoning,"Finesse, Light",Exotic / Monk,1d6 Bludgeoning,"Finesse, Light",1lb.,5gp,2lb.,10gp,Misc Weapons
 Chakram / *Shuriken,Nick,Exotic / Monk,1d6 Slashing/*Piercing,"Finesse, Light, Thrown (30/120)",Exotic / Monk,1d6 Slashing/*Piercing,"Finesse, Light, Thrown (30/120)",1lb.,5gp,1lb.,5gp,Misc Weapons
-Tant?,Nick,Exotic / Monk,1d4 Slashing,"Finesse, Light, Thrown (20/60)",Exotic / Monk,1d4 Slashing,"Finesse, Light, Thrown (20/60)",1lb.,10gp,1lb.,10gp,Misc Weapons
+Tanto,Nick,Exotic / Monk,1d4 Slashing,"Finesse, Light, Thrown (20/60)",Exotic / Monk,1d4 Slashing,"Finesse, Light, Thrown (20/60)",1lb.,10gp,1lb.,10gp,Misc Weapons
 Kodachi,Nick,Exotic / Monk,1d6 Slashing,"Finesse, Light",Exotic / Monk,1d6 Slashing,"Finesse, Light",2lb.,25gp,2lb.,25gp,Misc Weapons
 Katana,Graze,Exotic / Monk,1d8 Slashing,"Finesse, Versatile (1d10)",Exotic / Monk,1d10 Slashing,Finesse,3lb.,100gp,3lb.,100gp,Misc Weapons
 Naginata,Graze,Exotic / Monk,1d8 Slashing,"Versatile (1d10, Reach)",Exotic / Monk,1d10 Slashing,Reach,8lb.,150gp,8lb.,150gp,Misc Weapons

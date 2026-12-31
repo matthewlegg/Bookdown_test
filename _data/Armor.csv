@@ -1,0 +1,21 @@
+Name,Cost1,Cost2,Cost3,Armor Class (AC),Strength Requirement,Stealth Checks,Weight1,Weight2,Weight3,Armor Type,Table
+Gambeson,5gp,10gp,40gp,11 + Dex modifier,-,-,5lb.,10lb.,20lb.,Light,Armor
+Chain Shirt,25gp,50gp,200gp,12 + Dex modifier,-,-,10lb.,20lb.,40lb.,Light,Armor
+Hide,5gp,10gp,40gp,12 + Dex modifier (max 2),-,-,6lb.,12lb.,24lb.,Medium,Armor
+Brigandine,30gp,60gp,240gp,13 + Dex modifier (max 2),-,-,10lb.,20lb.,40lb.,Medium,Armor
+Breastplate,125gp,250gp,1000gp,14 + Dex modifier (max 2),-,-,15lb.,25lb.,50lb.,Medium,Armor
+Half Plate,250gp,500gp,2000gp,15 + Dex modifier (max 2),-,Disadvantage,20lb.,40lb.,80lb.,Medium,Armor
+Coat of Plates,25gp,50gp,200gp,14,-,Disadvantage,20lb.,40lb.,80lb.,Heavy,Armor
+Scale Mail,50gp,100gp,400gp,15,-,Disadvantage,25lb.,45lb.,90lb.,Heavy,Armor
+Chain Mail,75gp,150gp,600gp,16,Str 13,Disadvantage,25lb.,50lb.,100lb.,Heavy,Armor
+Splint Mail,300gp,600gp,2400gp,17,Str 15,Disadvantage,30lb.,60lb.,120lb.,Heavy,Armor
+Full Plate,750gp,"1,500gp",6000gp,18,Str 15,Disadvantage,35lb.,65lb.,130lb.,Heavy,Armor
+Brigandine (Half-Proof),1100gp,1250gp,1500gp,13 + Dex modifier (max 2),-,-,15lb.,30lb.,60lb.,Medium Armor,Reinforced
+Breastplate (Half-Proof),1200gp,1500gp,2500gp,14 + Dex modifier (max 2),-,-,20lb.,35lb.,65lb.,Medium Armor,Reinforced
+Half plate (Half-Proof),1500gp,2000gp,4000gp,15 + Dex modifier (max 2),Str 13,Disadvantage,25lb.,50lb.,100lb.,Medium Armor,Reinforced
+Breastplate (Full-Proof),2250gp,2500gp,4000gp,14 + Dex modifier (max 2),-,Disadvantage,25lb.,40lb.,80lb.,Medium Armor,Reinforced
+Half Plate (Full-Proof),2500gp,3000gp,6000gp,15 + Dex modifier (max 2),Str 15,Disadvantage,30lb.,60lb.,120lb.,Medium Armor,Reinforced
+Coat of Plates (Half-Proof),1100gp,1250gp,1500gp,14,Str 13,Disadvantage,30lb.,55lb.,110lb.,Heavy Armor,Reinforced
+Splint Mail (Half-Proof),1500gp,2000gp,5000gp,17,Str 17,Disadvantage,40lb.,75lb.,150lb.,Heavy Armor,Reinforced
+Full Plate (Half-Proof),2250gp,3500gp,10000gp,18,Str 19,Disadvantage,45lb.,80lb.,160lb.,Heavy Armor,Reinforced
+Full Plate (Full-Proof),3500gp,5000gp,14000gp,18,Str 21,Disadvantage,50lb.,95lb.,190lb.,Heavy Armor,Reinforced
